@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developer Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="heading">&lt;/&gt; Developer Finder</div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div class="searchBar">
+          <input
+            type="text"
+            class="devFinder"
+            placeholder="Search The Developer"
+          />
+          <button class="searchBtn">Search</button>
+        </div>
+
+        <div class="loader"></div>
+
+        <div class="userContainer">
+          <p id="notFound"></p>
+          <div class="userTopContainer">
+            <img id="userProfile" />
+            <p id="username"></p>
+          </div>
+          <div class="userFollowersAndFollowings">
+            <p id="followers"></p>
+            <p id="followings"></p>
+          </div>
+          <div class="repos">
+            <p id="repoNum"></p>
+            <button id="viewRepo"><a href="#">View Repos</a></button>
+          </div>
+
+          <a id="visitGithub" target="_blank">Visit Github </a>
+        </div>
+
+        <div class="repoContainer"></div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

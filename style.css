@@ -1,0 +1,154 @@
+.loader {
+  margin-top: 20px;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 5px solid black;
+  border-top: 5px solid red;
+  animation: loader 1s linear infinite;
+  display: none;
+}
+
+.heading {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.userContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.devFinder {
+  min-width: 250px;
+  height: 2rem;
+  border-radius: 8px;
+  border: 0.5px solid grey;
+}
+
+.userTopContainer {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.userFollowersAndFollowings{
+  width:100%;
+  max-width: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap:2rem;
+}
+
+#visitGithub{
+  text-decoration: none;
+  color: black;
+  line-height: 5rem;
+}
+
+.searchBar{
+  display: flex;
+  gap: 10px;
+}
+
+#userProfile {
+  display: none;
+  height: 5rem;
+  width: 5rem;
+  border-radius: 50%;
+  border: 0;
+}
+
+.searchBtn {
+  height: 2rem;
+  border-radius: 5px;
+  border: none;
+  min-width: 80px;
+}
+
+.searchBtn:hover{
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.repos{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#viewRepo{
+  height: 2rem;
+  border-radius: 5px;
+  border: none;
+  min-width: 80px;
+}
+
+#viewRepo a{
+  text-decoration: none;
+  color: black;
+}
+
+#viewRepo:hover{
+  opacity: 0.6;
+  cursor: pointer;
+  transform: scale(0.9);
+}
+
+
+.repoContainer{
+  width:100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap:2rem
+}
+
+.repocard{
+   width:80%;
+   border-radius: 1rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   border: 1px solid black;
+   padding: 5px;
+}
+
+.repocard a{
+  text-decoration: none;
+  background-color: rgb(174, 169, 169);
+  color: black;
+  padding: 0.5rem;
+  border:1px solid black;
+  border-radius: 0.5rem;
+}
+
+@keyframes loader {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
